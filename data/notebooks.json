@@ -1,0 +1,59 @@
+
+[
+  { 
+    "imagem": "./img/aspire.webp",
+    "modelo": "Acer Aspire 5",
+    "cpu": "Ryzen 7 5700U",
+    "ram": "16GB",
+    "ssd": "512GB",
+    "tela": "15.6' IPS Full HD",
+    "gpu": "Integrada Vega",
+    "os": "Windows 11 Home",
+    "uso_indicado": ["Estudante", "Programador", "Escritório"]
+  },
+  {
+    "imagem": "./img/asus.webp",
+    "modelo": "ASUS TUF A15",
+    "cpu": "Ryzen 7 7735HS",
+    "ram": "8GB (expansível)",
+    "ssd": "512GB NVMe",
+    "tela": "144Hz IPS",
+    "gpu": "RTX 2050",
+    "os": "Windows 11 Home",
+    "uso_indicado": ["Gamer", "Criador de conteúdo"]
+  },
+  {
+    "imagem": "./img/loq.avif",
+    "modelo": "LENOVO LOQ-e",
+    "cpu": "Intel Core i5-12450HX",
+    "ram": "16GB (expansível)",
+    "ssd": "512GB NVMe",
+    "tela": "15,6' FHD 144hz",
+    "gpu": "RTX 3050",
+    "os": "Linux Debian 12",
+    "uso_indicado": ["Gamer", "Criador de conteúdo"]
+  },
+  {
+    "imagem": "./img/ideapad.avif",
+    "modelo": "LENOVO IDEAPAD SLIM 3",
+    "cpu": "Intel Core i5-13420H",
+    "ram": "16GB (expansível)",
+    "ssd": "512GB NVMe",
+    "tela": "15,3' 60hz",
+    "gpu": "Intel UHD integrada",
+    "os": "Windows 11 Home",
+    "uso_indicado": ["Escritório", "Estudante"]
+  },
+  {
+    "imagem": "./img/vaio.webp",
+    "modelo": "VAIO FE16",
+    "cpu": "Ryzen 7 5825U",
+    "ram": "32GB (expansível)",
+    "ssd": "512GB NVMe",
+    "tela": "16' Widescreen 60hz",
+    "gpu": "Integrada",
+    "os": "Linux Debian 12",
+    "uso_indicado": ["Conforto", "Editor de vídeo"]
+  }
+
+]
